@@ -1,4 +1,4 @@
-## Table Of Contents
+# Table Of Contents
 
 - Global Colors
 - Global Fonts
