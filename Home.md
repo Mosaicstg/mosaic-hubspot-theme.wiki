@@ -1,1 +1,6 @@
-Welcome to the mosaic-hubspot-theme wiki!
+# Non-profit Starter theme
+
+- Theme Settings
+- Templates
+- Modules
+- Sections
