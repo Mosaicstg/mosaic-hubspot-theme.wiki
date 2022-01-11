@@ -160,17 +160,17 @@ This settings allows you to customize the spacing around the button text making 
 - Header:
   - Text:
     - Sets the color for the text of the table header
-  - Background
+  - Background:
     - Sets the background color for the table header
 - Body:
   - Text:
     - Sets the color for the text of the table body
-  - Background
+  - Background:
     - Sets the background color for the table body
 - Footer:
   - Text:
     - Sets the color for the text of the table footer
-  - Background
+  - Background:
     - Sets the background color for the table footer
 - Cells:
   - Spacing:
@@ -184,5 +184,31 @@ This settings allows you to customize the spacing around the button text making 
       - Sets the width for the borders of the table cells. The larger the number the larger the borders for your table cells become
 
 ## Website header
+
+- Menu
+  - Text:
+    - Font:
+    - Line Height:
+      - Sets the vertical height of each line of text.
+    - Letter Spacing:
+      - Sets the spacing between each letter in words. The larger the spacing the larger the spacing between each letter in each word.
+    - Transform:
+      - Sets the transform state of the text. You can set the text to be captialcase, uppercase or lowercase.
+- Dropdowns:
+
+  - Text:
+    - Sets the color for the drop down menu items
+  - Background:
+    - Sets the background color for drop down menu items
+  - Border:
+    - Style:
+      - Sets the border style for drop down menus. For example, you can set your borders to be solid, dashed, etc.
+    - Color:
+      - Sets the color and transparency level of the borders of drop down menus.
+    - Width:
+      - Sets the width for the borders of the drop down menus. The larger the number the larger the borders for your drop down menus become
+
+- Background:
+  - Sets the background color for the website header
 
 ## Website footer
