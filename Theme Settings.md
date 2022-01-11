@@ -62,7 +62,25 @@ For heading setings you can control the following:
 
 ### Body
 
+With these settings you'll be able to change the following for your website's body text:
+
+- Font:
+  - Font family
+  - Font size
+  - Color
+- Line Height
+- Letter Spacing
+
 ### Links
+
+With these settings you'll be able to change the following for your website's (non-button) links:
+
+- Font
+  - Font family
+  - Color
+  - Font weight and style
+    - This determines how bold you'd like links to be or if you want links to be italicized
+  - Underline
 
 ## Buttons
 
