@@ -15,6 +15,8 @@
 
 ![Theme Settings Screenshot](images/theme-settings-screenshot.png)
 
+Our theme settings allows you to manipulate many elements that are being used across the website such as header, footer background colors and text and typography.
+
 ## Global Colors
 
 These color settings are used or inherited (if no other value is set) by mulitple elements across the theme. These colors are also inherited by other settings too!
