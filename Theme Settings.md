@@ -227,6 +227,14 @@ This settings allows you to customize the spacing around the button text making 
 
 ### Header Background
 
-- Sets the background color for the website header
+Sets the background color for the website header
 
 ## Website footer
+
+### Footer Text
+
+Sets the text color for the website footer
+
+### Footer Background
+
+Sets the background color for the website footer
