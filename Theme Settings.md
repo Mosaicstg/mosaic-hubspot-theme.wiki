@@ -157,6 +157,32 @@ This settings allows you to customize the spacing around the button text making 
 
 ## Tables
 
+- Header:
+  - Text:
+    - Sets the color for the text of the table header
+  - Background
+    - Sets the background color for the table header
+- Body:
+  - Text:
+    - Sets the color for the text of the table body
+  - Background
+    - Sets the background color for the table body
+- Footer:
+  - Text:
+    - Sets the color for the text of the table footer
+  - Background
+    - Sets the background color for the table footer
+- Cells:
+  - Spacing:
+    - Sets the amount of padding surrounding the text for individual table cells
+  - Border:
+    - Style:
+      - Sets the border style for table cells. For example, you can set your borders to be solid, dashed, etc.
+    - Color:
+      - Sets the color and transparency level of the borders of table cells
+    - Width:
+      - Sets the width for the borders of the table cells. The larger the number the larger the borders for your table cells become
+
 ## Website header
 
 ## Website footer
