@@ -129,6 +129,32 @@ This settings allows you to customize the spacing around the button text making 
 
 ## Forms
 
+- Title:
+  - Text:
+    - Sets the color of the form titles
+- Labels
+  - Text:
+    - Sets the color of the form field labels
+- Help text
+  - Text:
+    - Sets the color of the form fields help text
+- Fields:
+  - Placeholder:
+    - Set the color for the placeholder for form fields
+  - Text:
+    - Set the color for the text of form fields
+  - Background:
+    - Set the background color for the form fields
+  - Border:
+    - Style:
+      - Sets the border style for forms fields. For example, you can set your borders to be solid, dashed, etc.
+    - Color:
+      - Sets the color and transparency level of the borders of form fields
+    - Width:
+      - Sets the width for the borders of the form fields. The larger the number the larger the borders for your form fields become
+  - Corner:
+    - Set the border radius of the form fields. The higher the number the more rounded your form fields become.
+
 ## Tables
 
 ## Website header
