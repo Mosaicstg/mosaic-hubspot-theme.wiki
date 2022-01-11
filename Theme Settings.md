@@ -1,5 +1,6 @@
 # Table Of Contents
 
+- [Background Information](#background-information)
 - [Global Colors](#global-colors)
 - [Global Fonts](#global-fonts)
 - [Spacing](#spacing)
@@ -9,6 +10,10 @@
 - [Tables](#tables)
 - [Website header](#website-header)
 - [Website footer](#website-footer)
+
+## Background Information
+
+![Theme Settings Screenshot](images/theme-settings-screenshot.png)
 
 ## Global Colors
 
