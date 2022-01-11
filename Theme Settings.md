@@ -91,15 +91,41 @@ With these settings you'll be able to change the following for your website's (n
 
 ## Buttons
 
+The following group of settings gives you control to customize buttos being used across your website.
+
 ### Button Text
+
+- Font:
+  - Font family
+  - Font size
+  - Color
+  - Font weight and style
+    - This detemines how bold or italicized you'd like your buttons to be
+- Line height
+- Letter Spacing
+- Transform
 
 ### Background
 
+This settings is a color field for settings the background color and transparency of the background color.
+
 ### Border
+
+- Border:
+  - Style
+    - Determines the style of border you'd like to use. From solid line border to dashed line borders.
+  - Color
+    - Allows you to set the color of the borders of your button. This by default inherits the color of the background color settings of the button
+  - Width
+    - Here you can set the width of the border. The greater the number (in pixels) the larger your button borders become.
 
 ### Corner
 
+This settings allows you to change the sharpness of the corners of your buttons. The higher the radius to more rounded your buttons are.
+
 ### Button Spacing
+
+This settings allows you to customize the spacing around the button text making the button larger vertically or horizontally.
 
 ## Forms
 
