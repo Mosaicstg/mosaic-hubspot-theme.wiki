@@ -1,6 +1,8 @@
 # Table of Contents
 
 - [Home](#home)
+- [About](#about)
+- [Donate](#donate)
 - [Blog Listing](#blog-listing)
 - [Blog Post](#blog-post)
 - [404](#404)
@@ -13,6 +15,14 @@
 ## Home
 
 The Home template consists of 7 sections: "Homepage Hero", "Call to Action", "Two-column Content", "Multi-column Content", "Overlapping Split Grid", "Our Partners", and "Donate".
+
+## About
+
+The About template consists of the "Internal Page Hero" section and five modules. The modules include two HubSpot "Rich Text" modules, one "Vertical Bar" module, and one "Three Column Image Grid" module.
+
+## Donate
+
+The Donate template consists of the "Internal Page Hero" section and five modules. The modules include two HubSpot "Rich Text" modules, one "Action Center" module, one "Vertical Bar" module, and one "Three Column Image Grid" module.
 
 ## Blog Listing
 
