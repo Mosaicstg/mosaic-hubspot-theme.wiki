@@ -49,7 +49,7 @@ The "Overlapping Split Grid" module consist of an image with an overlapping cont
 The "Partner Logos" module consists of a row of five logos by default. You may add or remove as many logos as desired. Customizable elements of each logo circle include the logo image. 
 
 ## Social Follow
-The "Social Follow" module consists of four social icons by default: Facebook, Twitter, Linkedin, and Instagram. Customizable elements of each icon includes social account, social link, accessibility options, fill color, size, background color, border radius, spacing and alignment. 
+The "Social Follow" module consists of four social icons by default: Facebook, Twitter, Linkedin, and Instagram. Customizable elements of each icon include social account, social link, accessibility options, fill color, size, background color, border radius, spacing and alignment. 
 
 ## Header Social Icons
 The "Header Social Icons" module consists of three social media icons: Facebook, Instagram, and Twitter. The icons can be changed by simply replacing the Font Awesome HTML. Customizable elements of each icon include the icon, link, and icon color.
