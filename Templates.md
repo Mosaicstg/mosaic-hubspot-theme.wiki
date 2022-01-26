@@ -18,11 +18,11 @@ The Home template consists of 7 sections: "Homepage Hero", "Call to Action", "Tw
 
 ## About
 
-The About template consists of the "Internal Page Hero" section and five modules. The modules include two HubSpot "Rich Text" modules, one "Vertical Bar" module, and one "Three Column Image Grid" module.
+The About template consists of the "Internal Page Hero" section, the "Three-column Image Grid" section, and three modules. The modules include two HubSpot "Rich Text" modules, and one "Vertical Bar" module.
 
 ## Donate
 
-The Donate template consists of the "Internal Page Hero" section and five modules. The modules include two HubSpot "Rich Text" modules, one "Action Center" module, one "Vertical Bar" module, and one "Three Column Image Grid" module.
+The Donate template consists of the "Internal Page Hero" section, the "Three-column Image Grid" section, and four modules. The modules include two HubSpot "Rich Text" modules, one "Action Center" module, and one "Vertical Bar" module.
 
 ## Blog Listing
 

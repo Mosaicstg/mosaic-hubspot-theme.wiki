@@ -7,8 +7,8 @@
 - [Multi-column Content](#multi-column-content)
 - [Our Partners](#our-partners)
 - [Overlapping Split Grid](#overlapping-split-grid)
-- [Three Column Image Grid](#three-column-image-grid)
-- [Two Column Content](#two-column-content)
+- [Three-column Image Grid](#three-column-image-grid)
+- [Two-column Content](#two-column-content)
 - [Video Hero](#video-hero)
 
 ## Call to Action
@@ -32,11 +32,11 @@ The "Our Partners" section consists of one HubSpot "Rich Text" module, one "Vert
 ## Overlapping Split Grid
 The "Overlapping Split Grid" section consists of one HubSpot "Rich Text" module, one "Vertical Bar" module, and one "Overlapping Split Grid" module.
 
-## Three Column Image Grid
+## Three-column Image Grid
 The "Three Column Image Grid" section consists of six "Image with Caption" modules, split into two rows. 
 
-## Two Column Content
-The "Two-Column Content" section consists of two HubSpot "Rich Text" modules.
+## Two-column Content
+The "Two-column Content" section consists of two HubSpot "Rich Text" modules.
 
 ## Video Hero
 The "Video Hero" section consists of one "Video Hero Banner" module. 

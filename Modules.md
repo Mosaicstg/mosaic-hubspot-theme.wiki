@@ -14,7 +14,7 @@
 - [Partner Logos](#partner-logos)
 - [Social Follow](#social-follow)
 - [Header Social Icons](#header-social-icons)
-- [Three Column Action Grid](#three-column-action-grid)
+- [Three-column Action Grid](#three-column-action-grid)
 - [Vertical Bar](#vertical-bar)
 - [Video Hero Banner](#video-hero-banner)
 
@@ -57,13 +57,13 @@ The "Overlapping Split Grid" module consist of an image with an overlapping cont
 The "Partner Logos" module consists of a row of five logos by default. You may add or remove as many logos as desired. Customizable elements of each logo circle include the logo image. 
 
 ## Social Follow
-The "Social Follow" module consists of four social icons by default: Facebook, Twitter, Linkedin, and Instagram. Customizable elements of each icon include social account, social link, accessibility options, fill color, size, background color, border radius, spacing and alignment. 
+The "Social Follow" module consists of four social icons by default: Facebook, Twitter, LinkedIn, and Instagram. Customizable elements of each icon include social account, social link, accessibility options, fill color, size, background color, border radius, spacing and alignment. 
 
 ## Header Social Icons
 The "Header Social Icons" module consists of three social media icons: Facebook, Instagram, and Twitter. The icons can be changed by simply replacing the Font Awesome HTML. Customizable elements of each icon include the icon, link, and icon color.
 
-## Three Column Action Grid
-The "Three Column Action Grid" module consists of a three column layout. Customizable elements of each column include the text, text color, link, icon, the option to hide/display the icon, and a background color.
+## Three-column Action Grid
+The "Three-column Action Grid" module consists of a three-column layout. Customizable elements of each column include the text, text color, link, icon, the option to hide/display the icon, and a background color.
 
 ## Vertical Bar
 The "Vertical Bar" module consists of one vertical bar, which is 100px tall and 1px wide. This is typically used as a content separator. Customizable elements of this module include the bar color. 
