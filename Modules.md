@@ -6,15 +6,17 @@
 - [Bucket Grid](#bucket-grid)
 - [Button](#button)
 - [Featured Blog Post](#featured-blog-post)
+- [Image with Caption](#image-with-caption)
 - [Internal Page Hero](#internal-page-hero)
+- [Link with Icon](#link-with-icon)
 - [Menu](#menu)
 - [Overlapping Split Grid](#overlapping-split-grid)
 - [Partner Logos](#partner-logos)
 - [Social Follow](#social-follow)
 - [Header Social Icons](#header-social-icons)
 - [Three Column Action Grid](#three-column-action-grid)
-- [Three Column Image Grid](#three-column-image-grid)
 - [Vertical Bar](#vertical-bar)
+- [Video Hero Banner](#video-hero-banner)
 
 ## Action Center
 The "Action Center" module consists of a background color and a row of five buttons. You may add or remove as many buttons as desired. Customizable elements of each button include text, text color, link, background color, and border color. 
@@ -36,8 +38,14 @@ The "Button" module consists of a button link and button text. Customizable elem
 ## Featured Blog Post
 The "Featured Blog Post" module consists of a background color, a blog selection dropdown menu, and a tag selection dropdown menu. You can select the blog you want to pull a post from, and then determine what tag you would like to pull a post from. 
 
+## Image with Caption
+The "Image with Caption" module consists of one image and one rich text field below it. 
+
 ## Internal Page Hero
-The "Internal Page Hero" module consists of a background image and a rich text section.
+The "Internal Page Hero" module consists of a background image, overlay and a rich text section. Customizable elements of this module include the background image, overlay color & opacity, headline text, padding, and max-width. 
+
+## Link with Icon
+The "Link with Icon" module consists of a text field, a link, and an icon. Customizable elements of this module include text, text color, font weight, link, icon, and the option to hide the icon. 
 
 ## Menu
 The "Menu" module consists of a menu selection dropdown and max level options. Customizable elements of this module include text color, drop down text color, drop down background color, and drop down border options. 
@@ -57,8 +65,8 @@ The "Header Social Icons" module consists of three social media icons: Facebook,
 ## Three Column Action Grid
 The "Three Column Action Grid" module consists of a three column layout. Customizable elements of each column include the text, text color, link, icon, the option to hide/display the icon, and a background color.
 
-## Three Column Image Grid
-The "Three Column Image Grid" module consists of a three column layout. Each column has an image and an image caption, which both can be customized. You may add or remove as many images as desired. 
-
 ## Vertical Bar
 The "Vertical Bar" module consists of one vertical bar, which is 100px tall and 1px wide. This is typically used as a content separator. Customizable elements of this module include the bar color. 
+
+## Video Hero Banner
+The "Video Hero Banner" module consists of a video, headline, overlay, and the option to use a background image instead. Customizable elements of this module include the video, overlay color & opacity, headline text, background image, padding, and max-width. 
